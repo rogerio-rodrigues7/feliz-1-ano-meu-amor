@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz 1 ano, meu amor! 💕</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="responsivo.css">
+</head>
+<body>
+
+  <div id="particles-container"></div>
+  <!-- ================= LOADING ================= -->
+  <div id="loading">
+    <div class="loaderAnimation">🤟❤️✨</div>
+    <p>Carregando surpresa...</p>
+  </div>
+
+  <!-- ================= TELA INICIAL (CORAÇÃO) ================= -->
+  <div id="start-screen" class="screen">
+    <div class="inicialScreen">
+
+      <button id="heartBtn" class="heartBtn"></button>
+
+      <h2>Feliz 1 ano de namoro, frô!</h2>
+      <small>Toque no coração para abrir</small>
+
+    </div>
+  </div>
+
+  <!-- ================= STORY / APP ================= -->
+  <div id="story-app" class="screen">
+
+    <!-- BARRA DE PROGRESSO -->
+    <div id="progress-bar"></div>
+
+    <!-- CONTEÚDO DAS CENAS -->
+    <div id="story-content"></div>
+
+  </div>
+
+  <!-- ISSO É PAPO DE UNDAIA -->
+  <div id="undaia-screen" class="screen">
+      <h2>Isso foi papo de UNDAIA kkkkkkkkkkkk</h2>
+  </div>
+
+  <!-- TELA FINAL -->
+  <div id="final-screen" class="screen">
+
+    <div class="final-content">
+      <h1>Feliz 1 ano de namoro, minha frô! 💕</h1>
+
+      <div class="final-buttons">
+        <button id="goToZap" onclick="window.location.href='https://api.whatsapp.com/send?phone=5538999243594&text=Eu%20te%20amo%2C%20meu%20amor%20😁🤟❤️✨'">❤️ Fale comigo ❤️</button>
+        <button id="goToStart">Recomeçar</button>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ================= ÁUDIO ================= -->
+  <audio id="music" src="assets/music/aliança.mp3"></audio>
+  <audio id="undaia" src="assets/music/undaia.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

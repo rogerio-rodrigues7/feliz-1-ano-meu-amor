@@ -1,0 +1,120 @@
+/* ================= RESPONSIVO ================= */
+
+/* 1024px */
+@media (max-width: 1024px) {
+    #story-content { font-size: 38px; }
+    .big-love      { font-size: 72px; }
+    .timer-title   { font-size: 32px; }
+
+    .time {
+        width: 120px;
+        height: 120px;
+        font-size: 18px;
+    }
+
+    .final-buttons button { padding: 16px 32px; font-size: 14px; }
+    #undaia-screen        { font-size: 36px; padding: 32px; }
+}
+
+/* 768px */
+@media (max-width: 768px) {
+    #story-content { font-size: 34px; padding: 20px; text-align: center; }
+    .big-love      { font-size: 60px; }
+    .timer-title   { font-size: 28px; }
+
+    .time {
+        width: 110px;
+        height: 110px;
+        font-size: 16px;
+        border-radius: 12px;
+    }
+
+    h2 { font-size: 20px; }
+
+    .heartBtn,
+    .heartBtn::before,
+    .heartBtn::after { width: 80px; height: 80px; }
+    .heartBtn::before { top: -48px; }
+    .heartBtn::after  { left: -48px; }
+
+    .final-buttons button { padding: 14px 28px; font-size: 13px; }
+    #undaia-screen        { font-size: 30px; padding: 28px; }
+}
+
+/* 480px */
+@media (max-width: 480px) {
+    #story-content { font-size: 30px; padding: 24px; text-align: center; }
+    .big-love      { font-size: 40px; }
+    .timer-title   { font-size: 24px; }
+
+    .time {
+        width: 130px;
+        height: 130px;
+        font-size: 16px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(255, 37, 102, 0.3);
+    }
+
+    .time-boxes {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    h2    { font-size: 25px; }
+    small { font-size: 15px; }
+
+    .heartBtn,
+    .heartBtn::before,
+    .heartBtn::after { width: 70px; height: 70px; }
+    .heartBtn::before { top: -42px; }
+    .heartBtn::after  { left: -42px; }
+
+    #progress-bar { gap: 3px; }
+
+    .final-buttons button { padding: 12px 24px; font-size: 15px; width: 80%; }
+
+    .heart  { transform: scale(0.6); }
+    .laugh  { font-size: 16px !important; }
+
+    #undaia-screen h2{ font-size: 30px }
+}
+
+/* 360px */
+@media (max-width: 360px) {
+    #story-content { font-size: 30px; padding: 20px; text-align: center; }
+    .big-love      { font-size: 35px; }
+    .timer-title   { font-size: 22px; }
+
+    .time {
+        width: 110px;
+        height: 110px;
+        font-size: 16px;
+        border-radius: 8px;
+    }
+
+    .time-boxes {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    h2    { font-size: 25px; }
+    small { font-size: 15px; }
+
+    .heartBtn,
+    .heartBtn::before,
+    .heartBtn::after { width: 60px; height: 60px; }
+    .heartBtn::before { top: -36px; }
+    .heartBtn::after  { left: -36px; }
+
+    #loading p       { font-size: 16px; }
+    .loaderAnimation { font-size: 40px; }
+
+    .final-buttons button { padding: 10px 20px; font-size: 15px; width: 90%; }
+
+    .heart { transform: scale(0.5); }
+    .laugh { font-size: 14px !important; }
+
+    #undaia-screen h2{ font-size: 28px }
+}
